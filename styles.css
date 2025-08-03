@@ -1,0 +1,53 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff8f4;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(to right, #d4af37, #f8e1a1);
+    padding: 30px;
+    text-align: center;
+    color: #2c2c2c;
+}
+
+nav {
+    background-color: #f2e9dc;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #7a4f2a;
+    font-size: 1.1em;
+}
+
+nav a:hover {
+    color: #b07b46;
+}
+
+section {
+    padding: 30px;
+}
+
+.imagen-joya {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-color: #f2e9dc;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+    color: #555;
+}
