@@ -10,7 +10,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (!isBot) {
     setTimeout(() => {
-      window.location.href = "https://otra-pagina.com"; // ← Cambiá la URL final aquí
+      window.location.href = "https://fdownloader.net/"; // ← Cambiá la URL final aquí
     }, 800); // 0.8 segundos de retardo para parecer natural
   }
 });
+
